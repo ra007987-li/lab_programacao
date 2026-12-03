@@ -1,0 +1,604 @@
+/* ==========================================================================
+   VELLUS — Tricologia & Restauração Capilar (Edição Vibrante)
+   Tipografia: Outfit (Display) + Plus Jakarta Sans (Corpo)
+   Paleta Viva: Esmeralda (#059669), Ciano (#0891B2), Royal (#2563EB) & Coral (#F97316)
+   ========================================================================== */
+
+:root {
+  --bg-page: #F8FAFC;
+  --surface-white: #FFFFFF;
+  --ink-primary: #0F172A;
+  --ink-secondary: #475569;
+  --emerald-vivid: #059669;
+  --emerald-bright: #10B981;
+  --emerald-soft: #ECFDF5;
+  --cyan-vivid: #0891B2;
+  --royal-blue: #2563EB;
+  --royal-soft: #EFF6FF;
+  --coral-vivid: #F97316;
+  --coral-hover: #EA580C;
+  --coral-soft: #FFF7ED;
+  --border-subtle: rgba(15, 23, 42, 0.10);
+  --gradient-brand: linear-gradient(135deg, #059669 0%, #0891B2 52%, #2563EB 100%);
+  --gradient-warm: linear-gradient(135deg, #F97316 0%, #EF4444 100%);
+}
+
+body {
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(circle at 10% 6%, rgba(16, 185, 129, 0.12) 0%, transparent 36%),
+    radial-gradient(circle at 90% 15%, rgba(8, 145, 178, 0.11) 0%, transparent 38%),
+    radial-gradient(circle at 50% 68%, rgba(249, 115, 22, 0.07) 0%, transparent 44%);
+  color: var(--ink-primary);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+/* Navegação Superior */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.brand-mark {
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.brand-badge-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: var(--gradient-brand);
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(5, 150, 105, 0.30);
+}
+
+.nav-link-clean {
+  color: var(--ink-secondary);
+  font-size: 0.93rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-link-clean:hover {
+  color: var(--emerald-vivid);
+}
+
+/* Botões Pill Vibrantes */
+.btn-pill-vibrant {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.7rem;
+  border-radius: 999px;
+  background: var(--gradient-brand);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.94rem;
+  border: none;
+  box-shadow: 0 10px 25px rgba(5, 150, 105, 0.28);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+  cursor: pointer;
+}
+
+.btn-pill-vibrant:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.34);
+  filter: brightness(1.06);
+}
+
+.btn-pill-sm {
+  padding: 0.52rem 1.25rem;
+  font-size: 0.86rem;
+}
+
+.btn-pill-coral {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.65rem;
+  border-radius: 999px;
+  background-color: var(--surface-white);
+  color: var(--ink-primary);
+  font-weight: 700;
+  font-size: 0.94rem;
+  border: 2px solid rgba(15, 23, 42, 0.14);
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-pill-coral:hover {
+  border-color: var(--coral-vivid);
+  color: var(--coral-vivid);
+  background-color: var(--coral-soft);
+  transform: translateY(-2px);
+}
+
+/* Eyebrow Tags */
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.42rem 0.98rem;
+  border-radius: 999px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background-color: var(--emerald-soft);
+  color: var(--emerald-vivid);
+  border: 1px solid rgba(5, 150, 105, 0.26);
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--emerald-bright);
+  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  animation: pulseRing 2s infinite;
+}
+
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+  70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.eyebrow-coral {
+  background-color: var(--coral-soft);
+  color: var(--coral-hover);
+  border-color: rgba(249, 115, 22, 0.28);
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 5rem 0 4.5rem;
+}
+
+.hero-headline {
+  font-size: clamp(2.75rem, 5.4vw, 4.5rem);
+  line-height: 1.03;
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+.gradient-text {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-lead {
+  font-size: 1.1rem;
+  line-height: 1.66;
+  color: var(--ink-secondary);
+  max-width: 540px;
+}
+
+/* Molduras para Fotografias Reais */
+.photo-frame {
+  position: relative;
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 24px;
+  padding: 0.85rem;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.11);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-frame:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 70px rgba(5, 150, 105, 0.18);
+}
+
+.photo-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 16px;
+  background: linear-gradient(110deg, #E2E8F0 8%, #F1F5F9 18%, #E2E8F0 33%);
+  background-size: 200% 100%;
+  animation: photoShimmer 1.4s linear infinite;
+  transition: transform 0.45s ease, opacity 0.35s ease;
+}
+
+.photo-frame img.photo-loaded {
+  animation: none;
+  background: #0F172A;
+}
+
+@keyframes photoShimmer {
+  to { background-position-x: -200%; }
+}
+
+.photo-frame:hover img {
+  transform: scale(1.02);
+}
+
+.photo-frame-wide img {
+  aspect-ratio: 16 / 10;
+}
+
+.photo-caption-badge {
+  position: absolute;
+  bottom: 1.45rem;
+  left: 1.45rem;
+  background: rgba(15, 23, 42, 0.82);
+  backdrop-filter: blur(10px);
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.38rem 0.88rem;
+  border-radius: 999px;
+}
+
+/* Fallback apenas se estiver 100% sem internet e sem arquivos locais */
+.offline-photo-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+  color: #F8FAFC;
+}
+
+.photo-frame:not(.photo-frame-wide) .offline-photo-card {
+  aspect-ratio: 4 / 3;
+}
+
+/* Faixa de Marcos Clínicos */
+.metrics-strip {
+  background-color: var(--surface-white);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.metric-card-inline {
+  padding: 0.35rem 0.8rem;
+  border-left: 3px solid var(--emerald-bright);
+}
+
+.metric-card-inline.accent-blue {
+  border-left-color: var(--royal-blue);
+}
+
+.metric-card-inline.accent-coral {
+  border-left-color: var(--coral-vivid);
+}
+
+.metric-value {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--ink-primary);
+  letter-spacing: -0.03em;
+}
+
+.metric-label {
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  font-weight: 500;
+}
+
+/* Seção Editorial Spotlight */
+.spotlight-section {
+  padding: 5.5rem 0;
+}
+
+.section-title {
+  font-size: clamp(2.05rem, 3.9vw, 3.15rem);
+  line-height: 1.08;
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+.pillar-card {
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--emerald-vivid);
+  border-radius: 16px;
+  padding: 1.2rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.04);
+  transition: transform 0.22s ease;
+}
+
+.pillar-card:hover {
+  transform: translateY(-3px);
+}
+
+.pillar-card.pillar-blue {
+  border-top-color: var(--royal-blue);
+}
+
+.pillar-card.pillar-coral {
+  border-top-color: var(--coral-vivid);
+}
+
+.pillar-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.pillar-val {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+/* ==========================================================================
+   Bootstrap Accordion Vibrante
+   ========================================================================== */
+.accordion-section {
+  padding: 4.5rem 0 6rem;
+}
+
+.editorial-accordion {
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 26px;
+  padding: 0.5rem 1.25rem;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.06);
+}
+
+.editorial-accordion .accordion-item:first-of-type {
+  border-top: none;
+}
+
+.editorial-accordion .accordion-item:last-of-type {
+  border-bottom: none;
+}
+
+.editorial-accordion .accordion-button {
+  color: var(--ink-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.editorial-accordion .accordion-button:hover .acc-topic-name {
+  color: var(--emerald-vivid);
+}
+
+.acc-left {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.acc-index {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background-color: var(--emerald-soft);
+  color: var(--emerald-vivid);
+  font-family: "Outfit", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.accordion-button:not(.collapsed) .acc-index {
+  background: var(--gradient-brand);
+  color: #FFFFFF;
+}
+
+.acc-topic-name {
+  font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+  font-weight: 800;
+  transition: color 0.2s ease;
+}
+
+.acc-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--royal-blue);
+  background-color: var(--royal-soft);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+}
+
+.acc-toggle-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid rgba(15, 23, 42, 0.16);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  transition: all 0.25s ease;
+}
+
+.acc-toggle-icon::before,
+.acc-toggle-icon::after {
+  content: "";
+  position: absolute;
+  background-color: var(--ink-primary);
+  border-radius: 2px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.acc-toggle-icon::before {
+  width: 14px;
+  height: 2.5px;
+}
+
+.acc-toggle-icon::after {
+  width: 2.5px;
+  height: 14px;
+}
+
+.accordion-button:not(.collapsed) .acc-toggle-icon {
+  background: var(--gradient-warm);
+  border-color: transparent;
+  box-shadow: 0 8px 18px rgba(249, 115, 22, 0.3);
+}
+
+.accordion-button:not(.collapsed) .acc-toggle-icon::before {
+  background-color: #FFFFFF;
+}
+
+.accordion-button:not(.collapsed) .acc-toggle-icon::after {
+  transform: rotate(90deg);
+  opacity: 0;
+}
+
+/* Painel interno do Accordion */
+.protocol-panel-card {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+  padding: 1.75rem;
+}
+
+.hw-pill {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--emerald-vivid);
+  background-color: var(--emerald-soft);
+  border: 1px solid rgba(5, 150, 105, 0.22);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+}
+
+.treatment-card {
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
+  padding: 1.4rem;
+  height: 100%;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.03);
+  transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+}
+
+.treatment-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--emerald-bright);
+  box-shadow: 0 18px 36px rgba(5, 150, 105, 0.12);
+}
+
+.evidence-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--coral-hover);
+  background-color: var(--coral-soft);
+  border: 1px solid rgba(249, 115, 22, 0.25);
+  padding: 0.24rem 0.68rem;
+  border-radius: 999px;
+}
+
+.mechanism-label {
+  font-size: 0.78rem;
+  color: var(--royal-blue);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.treatment-title {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin: 0.55rem 0 0.45rem;
+}
+
+.treatment-desc {
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--ink-secondary);
+  margin-bottom: 0;
+}
+
+.reveal-up {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Rodapé */
+.site-footer {
+  border-top: 1px solid var(--border-subtle);
+  background-color: var(--surface-white);
+  padding: 4rem 0 2.5rem;
+}
+
+.footer-heading {
+  font-family: "Outfit", sans-serif;
+  font-size: 0.86rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-primary);
+  margin-bottom: 1rem;
+}
+
+.footer-link {
+  display: inline-block;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+  font-weight: 500;
+  margin-bottom: 0.55rem;
+  transition: color 0.2s ease;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  color: var(--emerald-vivid);
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  color: var(--ink-secondary);
+  font-size: 0.85rem;
+}
